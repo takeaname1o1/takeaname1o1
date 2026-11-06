@@ -9,8 +9,7 @@
 ## 🎓 Education
 
 **National Institute of Technology, Silchar**, Assam  
-B.Tech in Computer Science and Engineering (2022 – Present)  
-**CGPA:** 6.38 / 10  
+B.Tech in Computer Science and Engineering (2022 – 2026)  
 **Relevant Coursework:** Data Structures & Algorithms, Operating Systems, DBMS, Computer Networks
 
 ---
