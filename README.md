@@ -2,7 +2,7 @@
 
 **Software Engineer | Full-Stack Developer | Flutter | C++**
 
-[📧 Email](mailto:jitenk_ug_22@cse.nits.ac.in) | [💻 GitHub](https://github.com/takeaname1o1) | [🔗 LinkedIn](https://www.linkedin.com/in/jiten-shah-72ab54202/) | [🧩 LeetCode](https://leetcode.com/u/ALPST0NE/) | [🌐 Portfolio](https://jiten.pythonanywhere.com)
+[📧 Email](mailto:jitenkr129152@gmail.com) | [💻 GitHub](https://github.com/takeaname1o1) | [🔗 LinkedIn](https://www.linkedin.com/in/jiten-shah-72ab54202/) | [🧩 LeetCode](https://leetcode.com/u/ALPST0NE/) | [🌐 Portfolio](https://jiten.pythonanywhere.com)
 
 ---
 
@@ -14,16 +14,7 @@ B.Tech in Computer Science and Engineering (2022 – 2026)
 
 ---
 
-## 💻 Technical Skills
 
-- **Languages:** C++, Python, JavaScript, Dart  
-- **Frameworks:** React, Flutter, Flask, FastAPI  
-- **Web:** Tailwind CSS, CSS, REST APIs  
-- **Databases:** SQLite, MongoDB  
-- **Tools:** Linux, Git, GitHub  
-- **Blockchain:** Solidity  
-
----
 
 ## 🛠 Experience
 
